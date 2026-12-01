@@ -1,0 +1,11 @@
+nbr de sites, nbr de véhicules
+4, 2
+véhicule capacité VX VY seuil_C
+V_0 6 0 0 1000
+V_1 6 5 5 1000
+site quantité_de_lait_disponible SX SY
+b 0 0 0
+s_0 2 1 0
+s_1 3 2 1
+s_2 1 4 3
+s_3 4 5 4
